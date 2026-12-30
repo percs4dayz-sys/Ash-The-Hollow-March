@@ -4,14 +4,14 @@ A single-player playtest for Windows and Android. Take a wooden puppet from the 
 
 ## Play on Windows
 
-1. Download [Ash for Windows x64](https://github.com/percs4dayz-sys/Ash-The-Hollow-March/releases/latest/download/Ash-The-Hollow-March-Windows-x64.zip).
+1. Download [Ash for Windows x64](https://github.com/SBaum-Productions/Ash-The-Hollow-March/releases/latest/download/Ash-The-Hollow-March-Windows-x64.zip).
 2. Extract the entire ZIP. Keep Ash.exe and Ash.pck together.
 3. Open Ash.exe. Try Ash Compatibility.bat if the screen stays black.
 
 ## Play on Android
 
 1. Pair a Bluetooth controller, or plug one in. The phone version needs one.
-2. On the phone, download [Ash for Android](https://github.com/percs4dayz-sys/Ash-The-Hollow-March/releases/latest/download/Ash-Android.apk).
+2. On the phone, download [Ash for Android](https://github.com/SBaum-Productions/Ash-The-Hollow-March/releases/latest/download/Ash-Android.apk).
 3. Open the file and allow the install.
 
 It needs a 64-bit Android phone. This build is experimental, and speed depends on the phone.
